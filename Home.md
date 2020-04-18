@@ -14,3 +14,21 @@ KBIL and 6S8 both use the BOI DP. As a result, ZLC would use the following as a 
 
 This DP serves KBIL and 6S8 airport. Type the RWY assignment after the command for KBIL such as
 {.CRAFTBIL28L}. For 6S8 airport, type {.TCRAFTBIL6S8}.
+
+
+
+Create these publications in the order listed below.
+
+Complete all of one type of publication prior to moving onto another.
+
+Example: Complete all IAPs before making any DPs.
+
+
+1)   APD (airport diagrams)
+
+2)   IAP (Instrument Approach Procedures)
+     -Note: Not including HI-IAPs
+
+3)   DP (Departure Procedures - ODP/SID)
+
+4)   STAR (Standard Terminal Arrival Route)
